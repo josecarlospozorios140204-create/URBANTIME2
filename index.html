@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>URBANTIME - Tienda de Gorras</title>
+  <link rel="stylesheet" href="estilos.css" />
+  <link rel="stylesheet" href="css/cart.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="topbar">
+    <div class="container nav">
+      <div class="logo">URBANTIME</div>
+      <nav>
+        <ul class="menu">
+  <li><a href="#inicio">Inicio</a></li>
+  <li><a href="#productos">Productos</a></li>
+  <li><a href="#contacto">Contacto</a></li>
+
+  <li>
+    <select id="filtroEstilo" class="menu-item dropdown-estilo">
+      <option value="">Todos los estilos</option>
+      <option value="59FIFTY">59FIFTY</option>
+      <option value="59FIFTY LOW PROFILE">59FIFTY Low Profile</option>
+      <option value="39THIRTY">39THIRTY</option>
+      <option value="9FIFTY">9FIFTY</option>
+      <option value="9TWENTY">9TWENTY</option>
+      <option value="9FORTY">9FORTY</option>
+      <option value="9SEVENTY">9SEVENTY</option>
+    </select>
+  </li>
+
+  <li>
+  <div class="search-toggle">
+    <button id="toggleSearch" class="search-icon">🔍</button>
+    <form id="buscador" class="search-bar hidden">
+      <input type="text" id="buscarInput" placeholder="Buscar gorras..." />
+      <button type="submit">Buscar</button>
+    </form>
+  </div> <!-- ← cierre correcto del div -->
+</li>
+
+
+
+
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Inicio -->
+  <section id="inicio" class="hero">
+    <div class="container">
+      <h1>Encuentra tu gorra favorita</h1>
+      <p>Gorras New Era originales al mejor precio.</p>
+      <a href="#productos" class="btn">Ver productos</a>
+    </div>
+  </section>
+
+  <!-- Productos -->
+  <section id="productos" class="section">
+    <div class="container">
+      <h2 class="titulo-centrado">Nuestros productos</h2>
+      <div id="productosGrid" class="grid"></div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="section">
+    <div class="container">
+      <h2>Contacto</h2>
+      <p>📧 contactogorrasonline@gmail.com</p>
+      <p>📱 +505 58271566</p>
+
+      <form class="contact-form">
+  <label>
+    <span>Nombre</span>
+    <input type="text" name="nombre" required />
+  </label>
+
+  <label>
+    <span>Correo</span>
+    <input type="email" name="correo" required />
+  </label>
+
+  <label class="mensaje">
+    <span>Mensaje</span>
+    <textarea name="mensaje" rows="4" required></textarea>
+  </label>
+
+  <button type="submit" class="btn">Enviar por Email</button>
+</form>
+
+    </div>
+  </section>
+
+  <!-- Carrito -->
+  <div id="cartSidebar" class="cart-sidebar hidden" aria-hidden="true">
+    <div class="cart-header">
+      <h3>Mi carrito</h3>
+      <button id="closeCartBtn" aria-label="Cerrar carrito">&times;</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-total">Total: <span id="cartTotal">0.00</span> C$</div>
+      <div class="cart-actions">
+        <button id="emptyCartBtn" class="btn">Vaciar carrito</button>
+        <button id="checkoutBtn" class="btn">💬 Pedir por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Botón flotante del carrito -->
+  <button id="openCartBtn" class="cart-toggle">
+    🛒 <span id="cartCountFloat">0</span>
+  </button>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a
+    id="whatsappBtn"
+    class="whatsapp-float"
+    href="https://wa.me/50558271566"
+    target="_blank"
+    rel="noopener"
+    aria-label="WhatsApp"
+  >
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+      <path
+        d="M20.52 3.48A11.85 11.85 0 0012 0C5.373 0 .01 5.373.01 12 0 14.2.532 16.28 1.54 18.06L0 24l6.13-1.54A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12 0-3.2-1.25-6.2-3.48-8.52zM12 21.6c-1.5 0-2.95-.4-4.22-1.14l-.3-.18-3.63.9.96-3.48-.2-.36A8.28 8.28 0 013.6 12c0-4.62 3.74-8.36 8.36-8.36 4.62 0 8.36 3.74 8.36 8.36 0 4.62-3.74 8.36-8.36 8.36z"
+        fill="currentColor"
+      />
+    </svg>
+  </a>
+
+  <!-- Script principal -->
+  <script src="script.js"></script>
+</body>
+</html>
